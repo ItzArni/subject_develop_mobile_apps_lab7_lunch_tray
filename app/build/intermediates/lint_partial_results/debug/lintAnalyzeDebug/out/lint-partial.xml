@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 8.5.0" type="partial_results">
+    <map id="UnsafeIntentLaunch">
+            <map id="unprotected">
+                <entry
+                    name="com.example.lunchtray.MainActivity"
+                    boolean="true"/>
+            </map>
+    </map>
+    <map id="UnusedResources">
+        <entry
+            name="model"
+            string="dimen[padding_medium(U),padding_small(U),thickness_divider(U)],drawable[ic_launcher_background(U),ic_launcher_foreground(U)],mipmap[ic_launcher(U),ic_launcher_round(U)],string[app_name(U),back_button(U),cancel(U),choose_accompaniment(U),choose_entree(U),choose_side_dish(U),next(U),order_checkout(U),start_order(U),order_summary(U),subtotal(U),tax(U),total(U),submit(U)],style[Theme_LunchTray(U)];5^3^4,6^3^4;;;"/>
+    </map>
+
+</incidents>
